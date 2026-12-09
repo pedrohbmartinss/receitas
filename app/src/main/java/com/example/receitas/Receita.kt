@@ -1,7 +1,8 @@
 package com.example.receitas
 
-// Modelo imutável de uma receita (todos os campos são "val").
-// A observação é opcional: pode ser nula quando a receita não tem dica extra.
+import kotlinx.serialization.Serializable
+
+@Serializable
 data class Receita(
     val id: Int,
     val nome: String,

@@ -1,14 +1,13 @@
 <resources>
     <string name="app_name">Receitas</string>
 
-    <!-- Tela principal (lista) -->
     <string name="titulo_lista">Minhas receitas</string>
-    <string name="descricao_imagem_receita">Ícone de receita</string>
+    <string name="botao_favoritos">Favoritos</string>
+    <string name="nenhuma_receita">Nenhuma receita encontrada</string>
 
-    <!-- Textos com valores preenchidos pelo código -->
     <string name="tempo_preparo">Tempo de preparo: %1$d min</string>
 
-    <!-- Tela de detalhes -->
+    <string name="titulo_detalhe">Receita</string>
     <string name="titulo_ingredientes">Ingredientes</string>
     <string name="titulo_modo_preparo">Modo de preparo</string>
     <string name="titulo_observacao">Observação</string>
@@ -18,4 +17,10 @@
     <string name="status_nao_favorita">Esta receita não está nos favoritos</string>
     <string name="botao_voltar">Voltar</string>
     <string name="receita_nao_encontrada">Receita não encontrada</string>
+
+    <string name="titulo_favoritos">Favoritos</string>
+    <string name="nenhum_favorito">Você ainda não favoritou nenhuma receita</string>
+
+    <string name="carregando">Carregando…</string>
+    <string name="botao_tentar_novamente">Tentar novamente</string>
 </resources>
