@@ -182,6 +182,11 @@ private fun ConteudoDetalhe(
         Text(receita.categoria)
         Text(stringResource(R.string.tempo_preparo, receita.tempoPreparoMinutos))
 
+        val porcoes = receita.porcoes
+        if (porcoes != null) {
+            Text(stringResource(R.string.rendimento, porcoes))
+        }
+
         Text(stringResource(R.string.titulo_ingredientes), style = MaterialTheme.typography.titleMedium)
         Text(receita.ingredientes.joinToString("\n") { ingrediente -> "• $ingrediente" })
 

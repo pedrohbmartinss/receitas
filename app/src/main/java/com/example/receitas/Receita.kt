@@ -10,5 +10,6 @@ data class Receita(
     val tempoPreparoMinutos: Int,
     val ingredientes: List<String>,
     val modoPreparo: String,
-    val observacao: String? = null
+    val observacao: String? = null,
+    val porcoes: Int? = null
 )

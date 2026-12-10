@@ -6,6 +6,7 @@
     <string name="nenhuma_receita">Nenhuma receita encontrada</string>
 
     <string name="tempo_preparo">Tempo de preparo: %1$d min</string>
+    <string name="rendimento">Rende %1$d porções</string>
 
     <string name="titulo_detalhe">Receita</string>
     <string name="titulo_ingredientes">Ingredientes</string>

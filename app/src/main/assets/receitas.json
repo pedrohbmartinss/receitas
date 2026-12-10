@@ -13,7 +13,8 @@
       "1 colher de sopa de fermento"
     ],
     "modoPreparo": "Bata no liquidificador as cenouras, os ovos e o óleo. Misture com o açúcar e a farinha, junte o fermento e asse a 180 °C por 40 minutos.",
-    "observacao": "Para a cobertura, derreta chocolate com um pouco de leite."
+    "observacao": "Para a cobertura, derreta chocolate com um pouco de leite.",
+    "porcoes": 12
   },
   {
     "id": 2,
@@ -26,7 +27,8 @@
       "2 colheres de sopa de chocolate em pó",
       "Chocolate granulado"
     ],
-    "modoPreparo": "Cozinhe o leite condensado, a manteiga e o chocolate em fogo baixo, mexendo até soltar do fundo da panela. Espere esfriar, enrole e passe no granulado."
+    "modoPreparo": "Cozinhe o leite condensado, a manteiga e o chocolate em fogo baixo, mexendo até soltar do fundo da panela. Espere esfriar, enrole e passe no granulado.",
+    "porcoes": 30
   },
   {
     "id": 3,
@@ -41,7 +43,8 @@
       "Cheiro-verde a gosto"
     ],
     "modoPreparo": "Refogue a carne com a cebola e o alho. Junte o arroz, cubra com água quente e cozinhe até secar. Finalize com cheiro-verde.",
-    "observacao": "Deixe a carne seca de molho na noite anterior, trocando a água algumas vezes."
+    "observacao": "Deixe a carne seca de molho na noite anterior, trocando a água algumas vezes.",
+    "porcoes": 4
   },
   {
     "id": 4,
@@ -56,7 +59,8 @@
       "200 g de queijo meia cura ralado",
       "Sal a gosto"
     ],
-    "modoPreparo": "Ferva o leite com o óleo e o sal e escalde o polvilho. Quando amornar, junte os ovos e o queijo, faça bolinhas e asse a 200 °C por 25 minutos."
+    "modoPreparo": "Ferva o leite com o óleo e o sal e escalde o polvilho. Quando amornar, junte os ovos e o queijo, faça bolinhas e asse a 200 °C por 25 minutos.",
+    "porcoes": 20
   },
   {
     "id": 5,
@@ -73,7 +77,8 @@
       "Folhas de louro"
     ],
     "modoPreparo": "Cozinhe o feijão com o louro. Frite o bacon, a linguiça e a costelinha, refogue a cebola e o alho e junte tudo ao feijão. Cozinhe em fogo baixo por 1 hora.",
-    "observacao": "Sirva com arroz, couve refogada, farofa e laranja."
+    "observacao": "Sirva com arroz, couve refogada, farofa e laranja.",
+    "porcoes": 10
   },
   {
     "id": 6,
@@ -100,7 +105,8 @@
       "1 xícara de açúcar para a calda"
     ],
     "modoPreparo": "Faça a calda derretendo o açúcar numa forma. Bata no liquidificador o leite condensado, o leite e os ovos, despeje na forma e asse em banho-maria a 180 °C por 1 hora. Espere esfriar e leve à geladeira antes de desenformar.",
-    "observacao": "Fica melhor se descansar na geladeira por algumas horas."
+    "observacao": "Fica melhor se descansar na geladeira por algumas horas.",
+    "porcoes": 8
   },
   {
     "id": 8,
@@ -116,7 +122,8 @@
       "200 g de champignon",
       "Sal e pimenta a gosto"
     ],
-    "modoPreparo": "Refogue a cebola e o frango até dourar. Junte o ketchup, a mostarda e o champignon e cozinhe por 10 minutos. Desligue o fogo, misture o creme de leite e sirva com arroz e batata palha."
+    "modoPreparo": "Refogue a cebola e o frango até dourar. Junte o ketchup, a mostarda e o champignon e cozinhe por 10 minutos. Desligue o fogo, misture o creme de leite e sirva com arroz e batata palha.",
+    "porcoes": 4
   },
   {
     "id": 9,
